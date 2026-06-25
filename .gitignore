@@ -1,0 +1,51 @@
+# ==============================
+# Node.js (Backend)
+# ==============================
+jejak-karuhun-backend/node_modules/
+jejak-karuhun-backend/npm-debug.log
+jejak-karuhun-backend/yarn-error.log
+
+# Environment variables (JANGAN PERNAH DI-COMMIT)
+jejak-karuhun-backend/.env
+.env
+.env.local
+
+# ==============================
+# Android / Gradle (Frontend)
+# ==============================
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+jejak-karuhun-frontend/.gradle/
+jejak-karuhun-frontend/build/
+jejak-karuhun-frontend/app/build/
+jejak-karuhun-frontend/local.properties
+jejak-karuhun-frontend/stitch_temp/
+stitch_temp/
+
+# ==============================
+# IDEs and Editors
+# ==============================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db

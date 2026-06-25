@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jejak Karuhun</string>
+    <string name="search_placeholder">Search prehistoric sites...</string>
+    <string name="destinasi_pilihan">Featured Destinations</string>
+    <string name="lihat_semua">See All</string>
+    <string name="jejak_terbaru">Latest Discoveries</string>
+    <string name="jelajah">Explore</string>
+    <string name="candi">Temple</string>
+    <string name="prasasti">Inscription</string>
+    <string name="museum">Museum</string>
+    <string name="arsitektur">Architecture</string>
+    <string name="baca">Read</string>
+</resources>

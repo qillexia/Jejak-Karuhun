@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Jejak Karuhun</string>
+    <string name="search_placeholder">Cari situs prasejarah...</string>
+    <string name="destinasi_pilihan">Destinasi Pilihan</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="jejak_terbaru">Jejak Terbaru</string>
+    <string name="jelajah">Jelajah</string>
+    <string name="candi">Candi</string>
+    <string name="prasasti">Prasasti</string>
+    <string name="museum">Museum</string>
+    <string name="arsitektur">Arsitektur</string>
+    <string name="baca">Baca</string>
+</resources>
